@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": { "model": "xcore:item/dynamic_block" }
+  }
+}

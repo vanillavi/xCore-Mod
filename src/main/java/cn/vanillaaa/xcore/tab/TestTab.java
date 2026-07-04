@@ -1,0 +1,1 @@
+package cn.vanillaaa.xcore.tab; import net.minecraft.client.Minecraft; import net.minecraft.world.item.CreativeModeTabs; import net.minecraft.world.flag.FeatureFlags; public class TestTab { public static void rebuild() { CreativeModeTabs.tryRebuildTabContents(FeatureFlags.REGISTRY.allFlags(), true, Minecraft.getInstance().player.connection.registryAccess()); } }

@@ -6,6 +6,9 @@
   "mixins": [
   ],
   "client": [
+    "MixinItemRenderer",
+    "MixinBreakingItemParticleProvider",
+    "MixinTerrainParticleProvider"
   ],
   "injectors": {
     "defaultRequire": 1
